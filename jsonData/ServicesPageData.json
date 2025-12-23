@@ -1,0 +1,38 @@
+[
+  {
+    "id":"1",
+    "image": "/images/service-1.jpg",
+    "title": "Residential Interior Design",
+    "desc": "Tailored design services for private homes, including room makeovers and complete home transformations."
+  },
+  {
+    "id":"2",
+    "image": "/images/service-2.jpg",
+    "title": "Commercial Interior Design",
+    "desc": "Designing functional and attractive interiors for businesses, including offices, retail spaces, and hospitality venues."
+  },
+  {
+    "id":"3",
+    "image": "/images/service-3.jpg",
+    "title": "Interior Design Consultation",
+    "desc": "Providing professional advice on concepts, color schemes & material selection."
+  },
+  {
+    "id":"4",
+    "image": "/images/service-4.jpg",
+    "title": "Outdoor & Landscape Design",
+    "desc": "Extending design services to outdoor spaces such as gardens, patios, and decks."
+  },
+  {
+    "id":"5",
+    "image": "/images/service-5.jpg",
+    "title": "Renovation and Remodeling",
+    "desc": "Overhauling existing spaces to modernize and improve functionality and aesthetics."
+  },
+  {
+    "id":"6",
+    "image": "/images/service-6.jpg",
+    "title": "Interior 2D/3D Layouts",
+    "desc": "Realistic 3D visualizations to help you envision your space before it’s build in real life. There are a variety…"
+  }
+]

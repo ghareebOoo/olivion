@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "image": "/images/team-1.jpg",
+        "name": "Olivia Peterson",
+        "role": "Interior Designer",
+        "message": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem ipsum neque eligendi in nobis corrupti necessitatibus nisi? Earum consequatur sunt cumque, repellendus praesentium voluptate nobis eveniet vero. Nobis, quia obcaecati"
+    },
+    {
+        "id": 2,
+        "image": "/images/team-2.jpg",
+        "name": "Mark Jackson",
+        "role": "Co-Founder & CEO",
+        "message": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem ipsum neque eligendi in nobis corrupti necessitatibus nisi? Earum consequatur sunt cumque, repellendus praesentium voluptate nobis eveniet vero. Nobis, quia obcaecati"
+    },
+    {
+        "id": 3,
+        "image": "/images/team-3.jpg",
+        "name": "Valeria Novikova",
+        "role": "Lighting Specialist",
+        "message": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem ipsum neque eligendi in nobis corrupti necessitatibus nisi? Earum consequatur sunt cumque, repellendus praesentium voluptate nobis eveniet vero. Nobis, quia obcaecati"
+    },
+    {
+        "id": 4,
+        "image": "/images/team-4.jpg",
+        "name": "Helen Reeves",
+        "role": "Material Consultant",
+        "message": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem ipsum neque eligendi in nobis corrupti necessitatibus nisi? Earum consequatur sunt cumque, repellendus praesentium voluptate nobis eveniet vero. Nobis, quia obcaecati"
+    },
+    {
+        "id": 5,
+        "image": "/images/team-5.jpg",
+        "name": "Jake Nicholson",
+        "role": "3D Visualization",
+        "message": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem ipsum neque eligendi in nobis corrupti necessitatibus nisi? Earum consequatur sunt cumque, repellendus praesentium voluptate nobis eveniet vero. Nobis, quia obcaecati"
+    },
+    {
+        "id": 6,
+        "image": "/images/team-6.jpg",
+        "name": "Alex Podzemsky",
+        "role": "Graphics Designer",
+        "message": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem ipsum neque eligendi in nobis corrupti necessitatibus nisi? Earum consequatur sunt cumque, repellendus praesentium voluptate nobis eveniet vero. Nobis, quia obcaecati"
+    }
+]

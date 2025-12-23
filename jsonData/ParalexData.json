@@ -1,0 +1,29 @@
+[
+      {
+        "id": 1,
+        "type": "Residentail",
+        "number": "01",
+        "title": "Industrial elegnce condo",
+        "location": "Berlin , Germany",
+        "year": "2025",
+        "bg": "/images/Paralex1.jpg"
+      },
+      {
+        "id": 2,
+        "type": "Residentail",
+        "number": "02",
+        "title": "Serene Space Studio",
+        "location": "Berlin , Germany",
+        "year": "2025",
+        "bg": "/images/Paralex2.jpg"
+      },
+      {
+        "id": 3,
+        "type": "Residentail",
+        "number": "03",
+        "title": "Urban Zen Apartment",
+        "location": "Berlin , Germany",
+        "year": "2025",
+        "bg": "/images/Paralex3.jpg"
+      }
+]

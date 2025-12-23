@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Renovation and remodeling",
+        "desc": "Eget odio non ac mi. Porttitor diam viverra est suspendisse. Fermentum est interdum.",
+        "image": "/images/expertise1.jpg"
+    },
+    {
+        "title": "Custom design consultation",
+        "desc": "Lacus non ultrices diam, placerat eu, tincidunt pulvinar lacus. Felis dui aliquet.",
+        "image": "/images/expertise2.jpg"
+    },
+    {
+        "title": "Space planning and layout",
+        "desc": "Lacus, pretium euismod ut tempus. Enim ante fermentum eget in id ridiculus.",
+        "image": "/images/expertise3.jpg"
+    },
+    {
+        "title": "3D design visualization",
+        "desc": "Natoque in sed mauris, sagittis. Nec id elementum, diam varius pharetra. Ullamcorper.",
+        "image": "/images/expertise4.jpg"
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "year": "2025",
+        "title": "Best Residential Design",
+       " category": "Interior Design",
+        "image": "/images/Award-1.jpg"
+    },
+    {
+        "year": "2024",
+        "title": "Top Commercial Design",
+        "category": "Architecture",
+        "image": "/images/Award-2.jpg"
+    },
+    {
+        "year": "2023",
+        "title": "Sustainable Design Award",
+        "category": "Community Center",
+        "image": "/images/Award-3.jpg"
+    },
+    {
+        "year": "2022",
+        "title": "Creative Office Space Award",
+        "category": "Corporation Building",
+        "image": "/images/Award-4.jpg"
+    },
+    {
+        "year": "2020",
+        "title": "Emerging Designer of the Year",
+        "category": "Interior Design",
+        "image": "/images/Award-5.jpg"
+    }
+]

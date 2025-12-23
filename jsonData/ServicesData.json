@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Residential Interior Design",
+    "des": "Tailored design services for private homes, including stylish room makeovers, complete home transformations, and personalized décor planning — creating comfortable, functional, and visually stunning living spaces that reflect each client’s unique taste and lifestyle.",
+    "number": "01",
+    "image": "/images/service-1.jpg"
+  },
+  {
+    "title": "Commercial Interior Design",
+    "des": "Designing functional and attractive interiors for businesses, including offices, retail spaces, and hospitality venues — blending creativity with practicality to enhance brand identity, improve productivity, and create inspiring environments that leave a lasting impression on clients and visitors.",
+    "number": "02",
+    "image": "/images/service-2.jpg"
+  },
+  {
+    "title": "Interior Design Consultation",
+    "des": "Providing professional advice on concepts, color schemes, and material selection — helping clients make informed design choices that balance aesthetics and functionality while ensuring each space reflects their personal vision, style, and desired atmosphere.",
+    "number": "03",
+    "image": "/images/service-3.jpg"
+  },
+  {
+    "title": "Outdoor & Landscape Design",
+    "des": "Extending design services to outdoor spaces such as gardens, patios, and decks — creating harmonious, functional, and visually appealing environments that seamlessly connect indoor and outdoor living.",
+    "number": "04",
+    "image": "/images/service-4.jpg"
+  },
+  {
+    "title": "Renovation and Remodeling",
+    "des": "Overhauling existing spaces to modernize and improve functionality and aesthetics — transforming outdated interiors into stylish, efficient, and inviting environments that align with contemporary design trends and enhance everyday living experiences.",
+    "number": "05",
+    "image": "/images/service-5.jpg"
+  }
+]
